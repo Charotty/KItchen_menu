@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Кухня</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_message">Добро пожаловать в нашу кухню!</string>
+    <string name="enter_name_hint">Введите, пожалуйста своё имя!</string>
+    <string name="continue_button">Продолжить</string>
+    <string name="empty_name_warning">Пожалуйста, введите ваше имя</string>
+    
+    <!-- Menu Screen -->
+    <string name="menu_title">Меню</string>
+    <string name="place_order_button">Сделать заказ</string>
+    
+    <!-- Order Screen -->
+    <string name="order_title">Ваш заказ</string>
+    <string name="confirm_order_button">Подтвердить заказ</string>
+    <string name="total_amount">Итого: %d ₽</string>
+    
+    <!-- Confirmation Screen -->
+    <string name="confirmation_title">Заказ подтвержден</string>
+    <string name="customer_name">Имя: %s</string>
+    <string name="order_summary">Ваш заказ:</string>
+    <string name="total_order_amount">Общая сумма: %d ₽</string>
+    
+    <!-- Dish Names -->
+    <string name="dish_pelmeni">Пельмени</string>
+    <string name="dish_morozhenoe">Мороженое</string>
+    <string name="dish_kartofel">Картофель</string>
+    <string name="dish_chay">Чай</string>
+    <string name="dish_yaytsa">Яйца</string>
+    <string name="dish_moloko">Молоко</string>
+    <string name="dish_makarony">Макароны</string>
+    <string name="dish_borshch">Борщ</string>
+    <string name="dish_kotlety">Котлеты</string>
+    <string name="dish_salat">Салат</string>
+    <string name="dish_kompot">Компот</string>
+    <string name="dish_hleb">Хлеб</string>
+    
+    <!-- Units -->
+    <string name="unit_pieces">шт.</string>
+    <string name="unit_kg">кг.</string>
+    <string name="unit_liters">л.</string>
+</resources>
